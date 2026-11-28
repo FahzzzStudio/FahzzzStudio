@@ -99,4 +99,14 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0ba9b4&height=100&section=footer" />
 </p>
 
+<h2 align="center" style="border-bottom: none; color: #0ba9b4;">Contribution Gallery</h2>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="GitHub 3D Contributions" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./contribution-city.svg" alt="GitHub Contribution City" width="100%" />
+</p>
+
 </div>
