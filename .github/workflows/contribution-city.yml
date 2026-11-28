@@ -1,0 +1,45 @@
+name: Generate Contribution City
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 18 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Checkout Contribution City source
+        uses: actions/checkout@v4
+        with:
+          repository: mna11/contribution-city
+          path: contribution-city-src
+
+      - name: Generate city SVG
+        working-directory: contribution-city-src
+        env:
+          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
+          GITHUB_USERNAME: FahzzzStudio
+        run: node generate-city.js
+
+      - name: Copy generated image
+        run: cp contribution-city-src/contribution-city.svg ./contribution-city.svg
+
+      - name: Commit and push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add contribution-city.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update contribution city"
+            git push
+          fi
