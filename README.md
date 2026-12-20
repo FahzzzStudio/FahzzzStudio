@@ -114,34 +114,43 @@
   </tr>
   <tr>
     <td align="center" colspan="2" valign="top">
-      <b>AI Models, Agents &amp; Creative AI Ecosystem</b><br/><br/>
-      <sub><b>LLMs &amp; Reasoning</b></sub><br/><br/>
-      <img src="./assets/icons/gemini.svg" height="38" width="38" alt="Google Gemini" title="Google Gemini" />&nbsp;
-      <img src="./assets/icons/openai.svg" height="38" width="38" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" />&nbsp;
-      <img src="./assets/icons/claude.svg" height="38" width="38" alt="Claude" title="Claude" />&nbsp;
-      <img src="./assets/icons/deepseek.svg" height="38" width="38" alt="DeepSeek" title="DeepSeek" />&nbsp;
-      <img src="./assets/icons/perplexity.svg" height="38" width="38" alt="Perplexity" title="Perplexity" />&nbsp;
-      <img src="./assets/icons/huggingface.svg" height="38" width="38" alt="Hugging Face" title="Hugging Face" />&nbsp;
-      <img src="./assets/icons/ollama.svg" height="38" width="38" alt="Ollama" title="Ollama" />&nbsp;
-      <img src="./assets/icons/openrouter.svg" height="38" width="38" alt="OpenRouter" title="OpenRouter" />
+      <b>AI Models, Agents &amp; Creative AI Ecosystem</b>
       <br/><br/>
-      <sub><b>AI Coding Agents &amp; Automation</b></sub><br/><br/>
-      <img src="./assets/icons/antigravity.svg" height="38" width="38" alt="Antigravity" title="Antigravity" />&nbsp;
-      <img src="./assets/icons/cursor.svg" height="38" width="38" alt="Cursor" title="Cursor" />&nbsp;
-      <img src="./assets/icons/copilot.svg" height="38" width="38" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
-      <img src="./assets/icons/anthropic.svg" height="38" width="38" alt="Claude Code" title="Claude Code" />&nbsp;
-      <img src="./assets/icons/v0.svg" height="38" width="38" alt="v0 by Vercel" title="v0 by Vercel" />&nbsp;
-      <img src="./assets/icons/n8n.svg" height="38" width="38" alt="n8n" title="n8n" />&nbsp;
-      <img src="./assets/icons/mcp.svg" height="38" width="38" alt="MCP Agents" title="MCP Agents" />
-      <br/><br/>
-      <sub><b>Generative Visual, Video &amp; Audio AI</b></sub><br/><br/>
-      <img src="./assets/icons/midjourney.svg" height="38" width="38" alt="Midjourney" title="Midjourney" />&nbsp;
-      <img src="./assets/icons/gemini.svg" height="38" width="38" alt="Imagen / Nano Banana" title="Imagen / Nano Banana" />&nbsp;
-      <img src="./assets/icons/runway.svg" height="38" width="38" alt="Runway" title="Runway" />&nbsp;
-      <img src="./assets/icons/kling.svg" height="38" width="38" alt="Kling AI" title="Kling AI" />&nbsp;
-      <img src="./assets/icons/sora.svg" height="38" width="38" alt="Veo / Sora" title="Veo / Sora" />&nbsp;
-      <img src="./assets/icons/elevenlabs.svg" height="38" width="38" alt="ElevenLabs" title="ElevenLabs" />&nbsp;
-      <img src="./assets/icons/suno.svg" height="38" width="38" alt="Suno" title="Suno" />
+      <table width="100%">
+        <tr>
+          <td align="center" width="33%" valign="top">
+            <sub><b>LLMs &amp; Reasoning</b></sub><br/><br/>
+            <img src="./assets/icons/gemini.svg" height="36" width="36" alt="Google Gemini" title="Google Gemini" />&nbsp;
+            <img src="./assets/icons/openai.svg" height="36" width="36" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" />&nbsp;
+            <img src="./assets/icons/claude.svg" height="36" width="36" alt="Claude" title="Claude" />&nbsp;
+            <img src="./assets/icons/deepseek.svg" height="36" width="36" alt="DeepSeek" title="DeepSeek" /><br/><br/>
+            <img src="./assets/icons/perplexity.svg" height="36" width="36" alt="Perplexity" title="Perplexity" />&nbsp;
+            <img src="./assets/icons/huggingface.svg" height="36" width="36" alt="Hugging Face" title="Hugging Face" />&nbsp;
+            <img src="./assets/icons/ollama.svg" height="36" width="36" alt="Ollama" title="Ollama" />&nbsp;
+            <img src="./assets/icons/openrouter.svg" height="36" width="36" alt="OpenRouter" title="OpenRouter" />
+          </td>
+          <td align="center" width="33%" valign="top">
+            <sub><b>AI Agents &amp; Automation</b></sub><br/><br/>
+            <img src="./assets/icons/antigravity.svg" height="36" width="36" alt="Antigravity" title="Antigravity" />&nbsp;
+            <img src="./assets/icons/cursor.svg" height="36" width="36" alt="Cursor" title="Cursor" />&nbsp;
+            <img src="./assets/icons/copilot.svg" height="36" width="36" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
+            <img src="./assets/icons/anthropic.svg" height="36" width="36" alt="Claude Code" title="Claude Code" /><br/><br/>
+            <img src="./assets/icons/v0.svg" height="36" width="36" alt="v0 by Vercel" title="v0 by Vercel" />&nbsp;
+            <img src="./assets/icons/n8n.svg" height="36" width="36" alt="n8n" title="n8n" />&nbsp;
+            <img src="./assets/icons/mcp.svg" height="36" width="36" alt="MCP Agents" title="MCP Agents" />
+          </td>
+          <td align="center" width="33%" valign="top">
+            <sub><b>Generative Media AI</b></sub><br/><br/>
+            <img src="./assets/icons/midjourney.svg" height="36" width="36" alt="Midjourney" title="Midjourney" />&nbsp;
+            <img src="./assets/icons/gemini.svg" height="36" width="36" alt="Imagen / Nano Banana" title="Imagen / Nano Banana" />&nbsp;
+            <img src="./assets/icons/runway.svg" height="36" width="36" alt="Runway" title="Runway" />&nbsp;
+            <img src="./assets/icons/kling.svg" height="36" width="36" alt="Kling AI" title="Kling AI" /><br/><br/>
+            <img src="./assets/icons/sora.svg" height="36" width="36" alt="Veo / Sora" title="Veo / Sora" />&nbsp;
+            <img src="./assets/icons/elevenlabs.svg" height="36" width="36" alt="ElevenLabs" title="ElevenLabs" />&nbsp;
+            <img src="./assets/icons/suno.svg" height="36" width="36" alt="Suno" title="Suno" />
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
