@@ -179,27 +179,26 @@
 
 ### Connect With Me
 
+<!-- Silakan ganti link placeholder (YOUR_*) sesuai akun Anda -->
 <div align="center">
 <p align="center">
-  <a href="mailto:fahzzzstd04@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="42" alt="Gmail" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/fahmi-dwi-santoso-540127321/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://www.instagram.com/_fahzzz" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="42" alt="Instagram" /></a>&nbsp;
-  <a href="https://www.behance.net/fahzzzstudio" title="Behance"><img src="https://skillicons.dev/icons?i=behance&theme=dark" width="42" alt="Behance" /></a>&nbsp;
-  <a href="https://www.pinterest.com/FahzzzStudioo" title="Pinterest"><img src="https://skillicons.dev/icons?i=pinterest&theme=dark" width="42" alt="Pinterest" /></a>&nbsp;
-  <a href="https://github.com/FahzzzStudio" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" alt="GitHub" /></a>&nbsp;
-  <a href="https://twitter.com/fahzzz" title="X / Twitter"><img src="https://skillicons.dev/icons?i=twitter&theme=dark" width="42" alt="X / Twitter" /></a>&nbsp;
-  <a href="https://discord.com/users/YOUR_DISCORD_ID" title="Discord"><img src="https://skillicons.dev/icons?i=discord&theme=dark" width="42" alt="Discord" /></a>
+  <a href="mailto:fahzzzstd04@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="42" height="42" alt="Gmail" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fahmi-dwi-santoso-540127321/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" height="42" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.instagram.com/_fahzzz" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="42" height="42" alt="Instagram" /></a>&nbsp;
+  <a href="https://www.behance.net/fahzzzstudio" title="Behance"><img src="./assets/icons/behance.svg" width="42" height="42" alt="Behance" /></a>&nbsp;
+  <a href="https://www.pinterest.com/FahzzzStudioo" title="Pinterest"><img src="./assets/icons/pinterest.svg" width="42" height="42" alt="Pinterest" /></a>&nbsp;
+  <a href="https://github.com/FahzzzStudio" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub" /></a>&nbsp;
+  <a href="https://twitter.com/fahzzz" title="X / Twitter"><img src="https://skillicons.dev/icons?i=twitter&theme=dark" width="42" height="42" alt="X / Twitter" /></a>&nbsp;
+  <a href="https://discord.com/users/YOUR_DISCORD_ID" title="Discord"><img src="https://skillicons.dev/icons?i=discord&theme=dark" width="42" height="42" alt="Discord" /></a>
 </p>
-
-<!-- Silakan ganti link placeholder di bawah sesuai akun Anda -->
 <p align="center">
-  <a href="https://your-portfolio-website.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=0ba9b4" alt="Portfolio Website"/></a>
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE"><img src="https://img.shields.io/badge/YouTube-0d1117?style=flat-square&logo=youtube&logoColor=0ba9b4" alt="YouTube"/></a>
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK"><img src="https://img.shields.io/badge/TikTok-0d1117?style=flat-square&logo=tiktok&logoColor=0ba9b4" alt="TikTok"/></a>
-  <a href="https://dribbble.com/YOUR_DRIBBBLE"><img src="https://img.shields.io/badge/Dribbble-0d1117?style=flat-square&logo=dribbble&logoColor=0ba9b4" alt="Dribbble"/></a>
-  <a href="https://www.threads.net/@_fahzzz"><img src="https://img.shields.io/badge/Threads-0d1117?style=flat-square&logo=threads&logoColor=0ba9b4" alt="Threads"/></a>
-  <a href="https://wa.me/62XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-0d1117?style=flat-square&logo=whatsapp&logoColor=0ba9b4" alt="WhatsApp"/></a>
-  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-0d1117?style=flat-square&logo=telegram&logoColor=0ba9b4" alt="Telegram"/></a>
+  <a href="https://your-portfolio-website.com" title="Portfolio Website"><img src="./assets/icons/portfolio.svg" width="42" height="42" alt="Portfolio Website" /></a>&nbsp;
+  <a href="https://www.youtube.com/@YOUR_YOUTUBE" title="YouTube"><img src="./assets/icons/youtube.svg" width="42" height="42" alt="YouTube" /></a>&nbsp;
+  <a href="https://www.tiktok.com/@YOUR_TIKTOK" title="TikTok"><img src="./assets/icons/tiktok.svg" width="42" height="42" alt="TikTok" /></a>&nbsp;
+  <a href="https://dribbble.com/YOUR_DRIBBBLE" title="Dribbble"><img src="./assets/icons/dribbble.svg" width="42" height="42" alt="Dribbble" /></a>&nbsp;
+  <a href="https://www.threads.net/@_fahzzz" title="Threads"><img src="./assets/icons/threads.svg" width="42" height="42" alt="Threads" /></a>&nbsp;
+  <a href="https://wa.me/62XXXXXXXXXX" title="WhatsApp"><img src="./assets/icons/whatsapp.svg" width="42" height="42" alt="WhatsApp" /></a>&nbsp;
+  <a href="https://t.me/YOUR_TELEGRAM" title="Telegram"><img src="./assets/icons/telegram.svg" width="42" height="42" alt="Telegram" /></a>
 </p>
 
 <p align="center">
