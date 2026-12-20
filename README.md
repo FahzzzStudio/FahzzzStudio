@@ -121,19 +121,19 @@
       <b>AI Models, Agents &amp; Creative AI Ecosystem</b><br/><br/>
       <sub><b>LLMs &amp; Reasoning</b></sub><br/>
       <img src="https://img.shields.io/badge/Google%20Gemini-0d1117?style=flat-square&logo=googlegemini&logoColor=0ba9b4" alt="Google Gemini"/>
-      <img src="https://img.shields.io/badge/ChatGPT%20%2F%20OpenAI-0d1117?style=flat-square&logo=openai&logoColor=0ba9b4" alt="OpenAI"/>
-      <img src="https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=anthropic&logoColor=0ba9b4" alt="Claude"/>
-      <img src="https://img.shields.io/badge/DeepSeek-0d1117?style=flat-square&logoColor=0ba9b4" alt="DeepSeek"/>
+      <img src="https://img.shields.io/badge/ChatGPT%20%2F%20OpenAI-0d1117?style=flat-square&logoColor=0ba9b4" alt="OpenAI"/>
+      <img src="https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=claude&logoColor=0ba9b4" alt="Claude"/>
+      <img src="https://img.shields.io/badge/DeepSeek-0d1117?style=flat-square&logo=deepseek&logoColor=0ba9b4" alt="DeepSeek"/>
       <img src="https://img.shields.io/badge/Perplexity-0d1117?style=flat-square&logo=perplexity&logoColor=0ba9b4" alt="Perplexity"/>
       <br/><br/>
       <sub><b>AI Coding Agents &amp; Automation</b></sub><br/>
-      <img src="https://img.shields.io/badge/Antigravity-0d1117?style=flat-square&logoColor=0ba9b4" alt="Antigravity"/>
-      <img src="https://img.shields.io/badge/Cursor-0d1117?style=flat-square&logoColor=0ba9b4" alt="Cursor"/>
+      <img src="https://img.shields.io/badge/Antigravity-0d1117?style=flat-square&logo=google&logoColor=0ba9b4" alt="Antigravity"/>
+      <img src="https://img.shields.io/badge/Cursor-0d1117?style=flat-square&logo=cursor&logoColor=0ba9b4" alt="Cursor"/>
       <img src="https://img.shields.io/badge/GitHub%20Copilot-0d1117?style=flat-square&logo=githubcopilot&logoColor=0ba9b4" alt="GitHub Copilot"/>
       <img src="https://img.shields.io/badge/Claude%20Code-0d1117?style=flat-square&logo=anthropic&logoColor=0ba9b4" alt="Claude Code"/>
       <img src="https://img.shields.io/badge/v0%20by%20Vercel-0d1117?style=flat-square&logo=vercel&logoColor=0ba9b4" alt="v0"/>
       <img src="https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=0ba9b4" alt="n8n"/>
-      <img src="https://img.shields.io/badge/MCP%20Agents-0d1117?style=flat-square&logoColor=0ba9b4" alt="MCP Agents"/>
+      <img src="https://img.shields.io/badge/MCP%20Agents-0d1117?style=flat-square&logo=modelcontextprotocol&logoColor=0ba9b4" alt="MCP Agents"/>
       <br/><br/>
       <sub><b>Generative Visual, Video &amp; Audio AI</b></sub><br/>
       <img src="https://img.shields.io/badge/Midjourney-0d1117?style=flat-square&logoColor=0ba9b4" alt="Midjourney"/>
@@ -141,8 +141,8 @@
       <img src="https://img.shields.io/badge/Runway-0d1117?style=flat-square&logoColor=0ba9b4" alt="Runway"/>
       <img src="https://img.shields.io/badge/Kling%20AI-0d1117?style=flat-square&logoColor=0ba9b4" alt="Kling AI"/>
       <img src="https://img.shields.io/badge/Veo%20%2F%20Sora-0d1117?style=flat-square&logoColor=0ba9b4" alt="Veo / Sora"/>
-      <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logoColor=0ba9b4" alt="ElevenLabs"/>
-      <img src="https://img.shields.io/badge/Suno-0d1117?style=flat-square&logoColor=0ba9b4" alt="Suno"/>
+      <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logo=elevenlabs&logoColor=0ba9b4" alt="ElevenLabs"/>
+      <img src="https://img.shields.io/badge/Suno-0d1117?style=flat-square&logo=suno&logoColor=0ba9b4" alt="Suno"/>
     </td>
   </tr>
 </table>
