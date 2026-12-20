@@ -82,67 +82,66 @@
     <td align="center" width="50%" valign="top">
       <b>Frontend &amp; Interactive Web</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&theme=dark" height="38" alt="Frontend Stack" /><br/><br/>
-      <img src="https://img.shields.io/badge/Framer%20Motion-0d1117?style=flat-square&logo=framer&logoColor=0ba9b4" alt="Framer Motion"/>
-      <img src="https://img.shields.io/badge/GSAP-0d1117?style=flat-square&logo=greensock&logoColor=0ba9b4" alt="GSAP"/>
-      <img src="https://img.shields.io/badge/Remotion-0d1117?style=flat-square&logoColor=0ba9b4" alt="Remotion"/>
-      <img src="https://img.shields.io/badge/shadcn%2Fui-0d1117?style=flat-square&logo=shadcnui&logoColor=0ba9b4" alt="shadcn/ui"/>
+      <img src="./assets/icons/framer.svg" height="38" width="38" alt="Framer Motion" title="Framer Motion" />&nbsp;
+      <img src="./assets/icons/gsap.svg" height="38" width="38" alt="GSAP" title="GSAP" />&nbsp;
+      <img src="./assets/icons/remotion.svg" height="38" width="38" alt="Remotion" title="Remotion" />&nbsp;
+      <img src="./assets/icons/shadcnui.svg" height="38" width="38" alt="shadcn/ui" title="shadcn/ui" />
     </td>
     <td align="center" width="50%" valign="top">
       <b>Backend, Database &amp; Data</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=nodejs,python,php,java,mysql,postgres,supabase,sklearn&theme=dark" height="38" alt="Backend and Data Stack" /><br/><br/>
-      <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=0ba9b4" alt="Pandas"/>
-      <img src="https://img.shields.io/badge/Matplotlib-0d1117?style=flat-square&logoColor=0ba9b4" alt="Matplotlib"/>
-      <img src="https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=0ba9b4" alt="Streamlit"/>
-      <img src="https://img.shields.io/badge/REST%20API-0d1117?style=flat-square&logoColor=0ba9b4" alt="REST API"/>
+      <img src="./assets/icons/pandas.svg" height="38" width="38" alt="Pandas" title="Pandas" />&nbsp;
+      <img src="./assets/icons/matplotlib.svg" height="38" width="38" alt="Matplotlib" title="Matplotlib" />&nbsp;
+      <img src="./assets/icons/streamlit.svg" height="38" width="38" alt="Streamlit" title="Streamlit" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
       <b>Design, Motion &amp; Creative Suite</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,au,xd,blender&theme=dark" height="38" alt="Design Suite" /><br/><br/>
-      <img src="https://img.shields.io/badge/Canva-0d1117?style=flat-square&logo=canva&logoColor=0ba9b4" alt="Canva"/>
-      <img src="https://img.shields.io/badge/CorelDRAW-0d1117?style=flat-square&logoColor=0ba9b4" alt="CorelDRAW"/>
-      <img src="https://img.shields.io/badge/Lightroom-0d1117?style=flat-square&logo=adobelightroom&logoColor=0ba9b4" alt="Lightroom"/>
-      <img src="https://img.shields.io/badge/InDesign-0d1117?style=flat-square&logo=adobeindesign&logoColor=0ba9b4" alt="InDesign"/>
-      <img src="https://img.shields.io/badge/CapCut-0d1117?style=flat-square&logoColor=0ba9b4" alt="CapCut"/>
-      <img src="https://img.shields.io/badge/DaVinci%20Resolve-0d1117?style=flat-square&logo=davinciresolve&logoColor=0ba9b4" alt="DaVinci Resolve"/>
-      <img src="https://img.shields.io/badge/Framer-0d1117?style=flat-square&logo=framer&logoColor=0ba9b4" alt="Framer"/>
+      <img src="./assets/icons/canva.svg" height="38" width="38" alt="Canva" title="Canva" />&nbsp;
+      <img src="./assets/icons/coreldraw.svg" height="38" width="38" alt="CorelDRAW" title="CorelDRAW" />&nbsp;
+      <img src="./assets/icons/lightroom.svg" height="38" width="38" alt="Adobe Lightroom" title="Adobe Lightroom" />&nbsp;
+      <img src="./assets/icons/indesign.svg" height="38" width="38" alt="Adobe InDesign" title="Adobe InDesign" />&nbsp;
+      <img src="./assets/icons/capcut.svg" height="38" width="38" alt="CapCut" title="CapCut" />&nbsp;
+      <img src="./assets/icons/davinciresolve.svg" height="38" width="38" alt="DaVinci Resolve" title="DaVinci Resolve" />&nbsp;
+      <img src="./assets/icons/framer.svg" height="38" width="38" alt="Framer" title="Framer" />
     </td>
     <td align="center" width="50%" valign="top">
       <b>Workflow &amp; Deployment</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,vscode,notion,postman&theme=dark" height="38" alt="Workflow Tools" /><br/><br/>
-      <img src="https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat-square&logo=githubactions&logoColor=0ba9b4" alt="GitHub Actions"/>
-      <img src="https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=0ba9b4" alt="Cloudflare"/>
-      <img src="https://img.shields.io/badge/Google%20Workspace-0d1117?style=flat-square&logo=google&logoColor=0ba9b4" alt="Google Workspace"/>
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,netlify,cloudflare,vscode,notion,postman&theme=dark" height="38" alt="Workflow Tools" />
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" valign="top">
       <b>AI Models, Agents &amp; Creative AI Ecosystem</b><br/><br/>
-      <sub><b>LLMs &amp; Reasoning</b></sub><br/>
-      <img src="https://img.shields.io/badge/Google%20Gemini-0d1117?style=flat-square&logo=googlegemini&logoColor=0ba9b4" alt="Google Gemini"/>
-      <img src="https://img.shields.io/badge/ChatGPT%20%2F%20OpenAI-0d1117?style=flat-square&logoColor=0ba9b4" alt="OpenAI"/>
-      <img src="https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=claude&logoColor=0ba9b4" alt="Claude"/>
-      <img src="https://img.shields.io/badge/DeepSeek-0d1117?style=flat-square&logo=deepseek&logoColor=0ba9b4" alt="DeepSeek"/>
-      <img src="https://img.shields.io/badge/Perplexity-0d1117?style=flat-square&logo=perplexity&logoColor=0ba9b4" alt="Perplexity"/>
+      <sub><b>LLMs &amp; Reasoning</b></sub><br/><br/>
+      <img src="./assets/icons/gemini.svg" height="38" width="38" alt="Google Gemini" title="Google Gemini" />&nbsp;
+      <img src="./assets/icons/openai.svg" height="38" width="38" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" />&nbsp;
+      <img src="./assets/icons/claude.svg" height="38" width="38" alt="Claude" title="Claude" />&nbsp;
+      <img src="./assets/icons/deepseek.svg" height="38" width="38" alt="DeepSeek" title="DeepSeek" />&nbsp;
+      <img src="./assets/icons/perplexity.svg" height="38" width="38" alt="Perplexity" title="Perplexity" />&nbsp;
+      <img src="./assets/icons/huggingface.svg" height="38" width="38" alt="Hugging Face" title="Hugging Face" />&nbsp;
+      <img src="./assets/icons/ollama.svg" height="38" width="38" alt="Ollama" title="Ollama" />&nbsp;
+      <img src="./assets/icons/openrouter.svg" height="38" width="38" alt="OpenRouter" title="OpenRouter" />
       <br/><br/>
-      <sub><b>AI Coding Agents &amp; Automation</b></sub><br/>
-      <img src="https://img.shields.io/badge/Antigravity-0d1117?style=flat-square&logo=google&logoColor=0ba9b4" alt="Antigravity"/>
-      <img src="https://img.shields.io/badge/Cursor-0d1117?style=flat-square&logo=cursor&logoColor=0ba9b4" alt="Cursor"/>
-      <img src="https://img.shields.io/badge/GitHub%20Copilot-0d1117?style=flat-square&logo=githubcopilot&logoColor=0ba9b4" alt="GitHub Copilot"/>
-      <img src="https://img.shields.io/badge/Claude%20Code-0d1117?style=flat-square&logo=anthropic&logoColor=0ba9b4" alt="Claude Code"/>
-      <img src="https://img.shields.io/badge/v0%20by%20Vercel-0d1117?style=flat-square&logo=vercel&logoColor=0ba9b4" alt="v0"/>
-      <img src="https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=0ba9b4" alt="n8n"/>
-      <img src="https://img.shields.io/badge/MCP%20Agents-0d1117?style=flat-square&logo=modelcontextprotocol&logoColor=0ba9b4" alt="MCP Agents"/>
+      <sub><b>AI Coding Agents &amp; Automation</b></sub><br/><br/>
+      <img src="./assets/icons/antigravity.svg" height="38" width="38" alt="Antigravity" title="Antigravity" />&nbsp;
+      <img src="./assets/icons/cursor.svg" height="38" width="38" alt="Cursor" title="Cursor" />&nbsp;
+      <img src="./assets/icons/copilot.svg" height="38" width="38" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
+      <img src="./assets/icons/anthropic.svg" height="38" width="38" alt="Claude Code" title="Claude Code" />&nbsp;
+      <img src="./assets/icons/v0.svg" height="38" width="38" alt="v0 by Vercel" title="v0 by Vercel" />&nbsp;
+      <img src="./assets/icons/n8n.svg" height="38" width="38" alt="n8n" title="n8n" />&nbsp;
+      <img src="./assets/icons/mcp.svg" height="38" width="38" alt="MCP Agents" title="MCP Agents" />
       <br/><br/>
-      <sub><b>Generative Visual, Video &amp; Audio AI</b></sub><br/>
-      <img src="https://img.shields.io/badge/Midjourney-0d1117?style=flat-square&logoColor=0ba9b4" alt="Midjourney"/>
-      <img src="https://img.shields.io/badge/Imagen%20%2F%20Nano%20Banana-0d1117?style=flat-square&logo=google&logoColor=0ba9b4" alt="Imagen"/>
-      <img src="https://img.shields.io/badge/Runway-0d1117?style=flat-square&logoColor=0ba9b4" alt="Runway"/>
-      <img src="https://img.shields.io/badge/Kling%20AI-0d1117?style=flat-square&logoColor=0ba9b4" alt="Kling AI"/>
-      <img src="https://img.shields.io/badge/Veo%20%2F%20Sora-0d1117?style=flat-square&logoColor=0ba9b4" alt="Veo / Sora"/>
-      <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logo=elevenlabs&logoColor=0ba9b4" alt="ElevenLabs"/>
-      <img src="https://img.shields.io/badge/Suno-0d1117?style=flat-square&logo=suno&logoColor=0ba9b4" alt="Suno"/>
+      <sub><b>Generative Visual, Video &amp; Audio AI</b></sub><br/><br/>
+      <img src="./assets/icons/midjourney.svg" height="38" width="38" alt="Midjourney" title="Midjourney" />&nbsp;
+      <img src="./assets/icons/gemini.svg" height="38" width="38" alt="Imagen / Nano Banana" title="Imagen / Nano Banana" />&nbsp;
+      <img src="./assets/icons/runway.svg" height="38" width="38" alt="Runway" title="Runway" />&nbsp;
+      <img src="./assets/icons/kling.svg" height="38" width="38" alt="Kling AI" title="Kling AI" />&nbsp;
+      <img src="./assets/icons/sora.svg" height="38" width="38" alt="Veo / Sora" title="Veo / Sora" />&nbsp;
+      <img src="./assets/icons/elevenlabs.svg" height="38" width="38" alt="ElevenLabs" title="ElevenLabs" />&nbsp;
+      <img src="./assets/icons/suno.svg" height="38" width="38" alt="Suno" title="Suno" />
     </td>
   </tr>
 </table>
