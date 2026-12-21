@@ -81,65 +81,95 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <b>Frontend &amp; Interactive Web</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&theme=dark" height="38" alt="Frontend Stack" /><br/><br/>
-      <img src="./assets/icons/framer.svg" height="38" width="38" alt="Framer Motion" title="Framer Motion" />&nbsp;
-      <img src="./assets/icons/gsap.svg" height="38" width="38" alt="GSAP" title="GSAP" />&nbsp;
-      <img src="./assets/icons/remotion.svg" height="38" width="38" alt="Remotion" title="Remotion" />&nbsp;
-      <img src="./assets/icons/shadcnui.svg" height="38" width="38" alt="shadcn/ui" title="shadcn/ui" />
+      <img src="https://skillicons.dev/icons?i=html&theme=dark" width="36" height="36" alt="HTML5" title="HTML5" />
+      <img src="https://skillicons.dev/icons?i=css&theme=dark" width="36" height="36" alt="CSS3" title="CSS3" />
+      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="36" height="36" alt="JavaScript" title="JavaScript" />
+      <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="36" height="36" alt="TypeScript" title="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="36" height="36" alt="React" title="React" />
+      <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="36" height="36" alt="Next.js" title="Next.js" />
+      <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" />
+      <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="36" height="36" alt="Bootstrap" title="Bootstrap" />
+      <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="36" height="36" alt="Vite" title="Vite" />
+      <img src="./assets/icons/framer.svg" width="36" height="36" alt="Framer Motion" title="Framer Motion" />
+      <img src="./assets/icons/gsap.svg" width="36" height="36" alt="GSAP" title="GSAP" />
+      <img src="./assets/icons/remotion.svg" width="36" height="36" alt="Remotion" title="Remotion" />
+      <img src="./assets/icons/shadcnui.svg" width="36" height="36" alt="shadcn/ui" title="shadcn/ui" />
     </td>
     <td align="center" width="50%" valign="top">
       <b>Backend, Database &amp; Data</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,python,php,java,mysql,postgres,supabase,sklearn&theme=dark" height="38" alt="Backend and Data Stack" /><br/><br/>
-      <img src="./assets/icons/pandas.svg" height="38" width="38" alt="Pandas" title="Pandas" />&nbsp;
-      <img src="./assets/icons/matplotlib.svg" height="38" width="38" alt="Matplotlib" title="Matplotlib" />&nbsp;
-      <img src="./assets/icons/streamlit.svg" height="38" width="38" alt="Streamlit" title="Streamlit" />
+      <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="36" height="36" alt="Node.js" title="Node.js" />
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" width="36" height="36" alt="Python" title="Python" />
+      <img src="https://skillicons.dev/icons?i=php&theme=dark" width="36" height="36" alt="PHP" title="PHP" />
+      <img src="https://skillicons.dev/icons?i=java&theme=dark" width="36" height="36" alt="Java" title="Java" />
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="36" height="36" alt="MySQL" title="MySQL" />
+      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />
+      <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="36" height="36" alt="Supabase" title="Supabase" />
+      <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="36" height="36" alt="Scikit-Learn" title="Scikit-Learn" />
+      <img src="./assets/icons/pandas.svg" width="36" height="36" alt="Pandas" title="Pandas" />
+      <img src="./assets/icons/matplotlib.svg" width="36" height="36" alt="Matplotlib" title="Matplotlib" />
+      <img src="./assets/icons/streamlit.svg" width="36" height="36" alt="Streamlit" title="Streamlit" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
       <b>Design, Motion &amp; Creative Suite</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,au,xd,blender&theme=dark" height="38" alt="Design Suite" /><br/><br/>
-      <img src="./assets/icons/canva.svg" height="38" width="38" alt="Canva" title="Canva" />&nbsp;
-      <img src="./assets/icons/coreldraw.svg" height="38" width="38" alt="CorelDRAW" title="CorelDRAW" />&nbsp;
-      <img src="./assets/icons/lightroom.svg" height="38" width="38" alt="Adobe Lightroom" title="Adobe Lightroom" />&nbsp;
-      <img src="./assets/icons/indesign.svg" height="38" width="38" alt="Adobe InDesign" title="Adobe InDesign" />&nbsp;
-      <img src="./assets/icons/capcut.svg" height="38" width="38" alt="CapCut" title="CapCut" />&nbsp;
-      <img src="./assets/icons/davinciresolve.svg" height="38" width="38" alt="DaVinci Resolve" title="DaVinci Resolve" />&nbsp;
-      <img src="./assets/icons/framer.svg" height="38" width="38" alt="Framer" title="Framer" />
+      <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="36" height="36" alt="Figma" title="Figma" />
+      <img src="https://skillicons.dev/icons?i=ps&theme=dark" width="36" height="36" alt="Adobe Photoshop" title="Adobe Photoshop" />
+      <img src="https://skillicons.dev/icons?i=ai&theme=dark" width="36" height="36" alt="Adobe Illustrator" title="Adobe Illustrator" />
+      <img src="https://skillicons.dev/icons?i=ae&theme=dark" width="36" height="36" alt="Adobe After Effects" title="Adobe After Effects" />
+      <img src="https://skillicons.dev/icons?i=pr&theme=dark" width="36" height="36" alt="Adobe Premiere Pro" title="Adobe Premiere Pro" />
+      <img src="https://skillicons.dev/icons?i=au&theme=dark" width="36" height="36" alt="Adobe Audition" title="Adobe Audition" />
+      <img src="https://skillicons.dev/icons?i=xd&theme=dark" width="36" height="36" alt="Adobe XD" title="Adobe XD" />
+      <img src="https://skillicons.dev/icons?i=blender&theme=dark" width="36" height="36" alt="Blender" title="Blender" />
+      <img src="./assets/icons/canva.svg" width="36" height="36" alt="Canva" title="Canva" />
+      <img src="./assets/icons/coreldraw.svg" width="36" height="36" alt="CorelDRAW" title="CorelDRAW" />
+      <img src="./assets/icons/lightroom.svg" width="36" height="36" alt="Adobe Lightroom" title="Adobe Lightroom" />
+      <img src="./assets/icons/indesign.svg" width="36" height="36" alt="Adobe InDesign" title="Adobe InDesign" />
+      <img src="./assets/icons/capcut.svg" width="36" height="36" alt="CapCut" title="CapCut" />
+      <img src="./assets/icons/davinciresolve.svg" width="36" height="36" alt="DaVinci Resolve" title="DaVinci Resolve" />
+      <img src="./assets/icons/framer.svg" width="36" height="36" alt="Framer" title="Framer" />
     </td>
     <td align="center" width="50%" valign="top">
       <b>Workflow &amp; Deployment</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,netlify,cloudflare,vscode,notion,postman&theme=dark" height="38" alt="Workflow Tools" />
+      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="36" height="36" alt="Git" title="Git" />
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" width="36" height="36" alt="GitHub" title="GitHub" />
+      <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="36" height="36" alt="GitHub Actions" title="GitHub Actions" />
+      <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="36" height="36" alt="Vercel" title="Vercel" />
+      <img src="https://skillicons.dev/icons?i=netlify&theme=dark" width="36" height="36" alt="Netlify" title="Netlify" />
+      <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="36" height="36" alt="Cloudflare" title="Cloudflare" />
+      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="36" height="36" alt="VS Code" title="VS Code" />
+      <img src="https://skillicons.dev/icons?i=notion&theme=dark" width="36" height="36" alt="Notion" title="Notion" />
+      <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="36" height="36" alt="Postman" title="Postman" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
       <b>AI Models &amp; Coding Agents</b><br/><br/>
-      <img src="./assets/icons/gemini.svg" height="38" width="38" alt="Google Gemini" title="Google Gemini" />&nbsp;
-      <img src="./assets/icons/openai.svg" height="38" width="38" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" />&nbsp;
-      <img src="./assets/icons/claude.svg" height="38" width="38" alt="Claude" title="Claude" />&nbsp;
-      <img src="./assets/icons/deepseek.svg" height="38" width="38" alt="DeepSeek" title="DeepSeek" />&nbsp;
-      <img src="./assets/icons/perplexity.svg" height="38" width="38" alt="Perplexity" title="Perplexity" />&nbsp;
-      <img src="./assets/icons/huggingface.svg" height="38" width="38" alt="Hugging Face" title="Hugging Face" />&nbsp;
-      <img src="./assets/icons/ollama.svg" height="38" width="38" alt="Ollama" title="Ollama" />&nbsp;
-      <img src="./assets/icons/openrouter.svg" height="38" width="38" alt="OpenRouter" title="OpenRouter" /><br/><br/>
-      <img src="./assets/icons/antigravity.svg" height="38" width="38" alt="Antigravity" title="Antigravity" />&nbsp;
-      <img src="./assets/icons/cursor.svg" height="38" width="38" alt="Cursor" title="Cursor" />&nbsp;
-      <img src="./assets/icons/copilot.svg" height="38" width="38" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
-      <img src="./assets/icons/anthropic.svg" height="38" width="38" alt="Claude Code" title="Claude Code" />
+      <img src="./assets/icons/gemini.svg" width="36" height="36" alt="Google Gemini" title="Google Gemini" />
+      <img src="./assets/icons/openai.svg" width="36" height="36" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" />
+      <img src="./assets/icons/claude.svg" width="36" height="36" alt="Claude" title="Claude" />
+      <img src="./assets/icons/deepseek.svg" width="36" height="36" alt="DeepSeek" title="DeepSeek" />
+      <img src="./assets/icons/perplexity.svg" width="36" height="36" alt="Perplexity" title="Perplexity" />
+      <img src="./assets/icons/huggingface.svg" width="36" height="36" alt="Hugging Face" title="Hugging Face" />
+      <img src="./assets/icons/ollama.svg" width="36" height="36" alt="Ollama" title="Ollama" />
+      <img src="./assets/icons/openrouter.svg" width="36" height="36" alt="OpenRouter" title="OpenRouter" />
+      <img src="./assets/icons/antigravity.svg" width="36" height="36" alt="Antigravity" title="Antigravity" />
+      <img src="./assets/icons/cursor.svg" width="36" height="36" alt="Cursor" title="Cursor" />
+      <img src="./assets/icons/copilot.svg" width="36" height="36" alt="GitHub Copilot" title="GitHub Copilot" />
+      <img src="./assets/icons/anthropic.svg" width="36" height="36" alt="Claude Code" title="Claude Code" />
     </td>
     <td align="center" width="50%" valign="top">
       <b>Generative Media &amp; AI Automation</b><br/><br/>
-      <img src="./assets/icons/midjourney.svg" height="38" width="38" alt="Midjourney" title="Midjourney" />&nbsp;
-      <img src="./assets/icons/gemini.svg" height="38" width="38" alt="Imagen / Nano Banana" title="Imagen / Nano Banana" />&nbsp;
-      <img src="./assets/icons/runway.svg" height="38" width="38" alt="Runway" title="Runway" />&nbsp;
-      <img src="./assets/icons/kling.svg" height="38" width="38" alt="Kling AI" title="Kling AI" />&nbsp;
-      <img src="./assets/icons/sora.svg" height="38" width="38" alt="Veo / Sora" title="Veo / Sora" />&nbsp;
-      <img src="./assets/icons/elevenlabs.svg" height="38" width="38" alt="ElevenLabs" title="ElevenLabs" />&nbsp;
-      <img src="./assets/icons/suno.svg" height="38" width="38" alt="Suno" title="Suno" /><br/><br/>
-      <img src="./assets/icons/v0.svg" height="38" width="38" alt="v0 by Vercel" title="v0 by Vercel" />&nbsp;
-      <img src="./assets/icons/n8n.svg" height="38" width="38" alt="n8n" title="n8n" />&nbsp;
-      <img src="./assets/icons/mcp.svg" height="38" width="38" alt="MCP Agents" title="MCP Agents" />
+      <img src="./assets/icons/midjourney.svg" width="36" height="36" alt="Midjourney" title="Midjourney" />
+      <img src="./assets/icons/gemini.svg" width="36" height="36" alt="Imagen / Nano Banana" title="Imagen / Nano Banana" />
+      <img src="./assets/icons/runway.svg" width="36" height="36" alt="Runway" title="Runway" />
+      <img src="./assets/icons/kling.svg" width="36" height="36" alt="Kling AI" title="Kling AI" />
+      <img src="./assets/icons/sora.svg" width="36" height="36" alt="Veo / Sora" title="Veo / Sora" />
+      <img src="./assets/icons/elevenlabs.svg" width="36" height="36" alt="ElevenLabs" title="ElevenLabs" />
+      <img src="./assets/icons/suno.svg" width="36" height="36" alt="Suno" title="Suno" />
+      <img src="./assets/icons/v0.svg" width="36" height="36" alt="v0 by Vercel" title="v0 by Vercel" />
+      <img src="./assets/icons/n8n.svg" width="36" height="36" alt="n8n" title="n8n" />
+      <img src="./assets/icons/mcp.svg" width="36" height="36" alt="MCP Agents" title="MCP Agents" />
     </td>
   </tr>
 </table>
