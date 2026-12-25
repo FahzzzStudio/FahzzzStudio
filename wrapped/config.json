@@ -1,0 +1,13 @@
+{
+  "login": "FahzzzStudio",
+  "displayName": "Fahzzz",
+  "tagline": "Creative Builder & Technologist · Fahzzz Creative Studio",
+  "year": null,
+  "career": [
+    { "name": "Fahzzz Creative Studio", "role": "Founder & Creative Builder", "period": "2024 to now" },
+    { "name": "UpCreative", "role": "Creative Direction & Content", "period": "2026 to now" },
+    { "name": "jeksoed.id", "role": "UI/UX Designer (App Store)", "period": "2026" },
+    { "name": "Noce & Menang", "role": "Social Media & Designer", "period": "2024 to 2026" },
+    { "name": "PT. Prabha Cipta", "role": "Social Media Designer", "period": "2024 to 2025" }
+  ]
+}
