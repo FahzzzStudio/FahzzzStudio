@@ -285,7 +285,7 @@ function demoData({ year, from, to }) {
 // ---------- cards ----------
 const W = 880;
 
-function storyBar(y, filled, count = 5) {
+function storyBar(y, filled, count = 6) {
   const gap = 8, x0 = 32, w = (W - 64 - gap * (count - 1)) / count;
   let s = "";
   for (let i = 0; i < count; i++) s += `<rect x="${x0 + i * (w + gap)}" y="${y}" width="${w}" height="4" rx="2" fill="${C.paper}" fill-opacity="${i < filled ? 1 : 0.22}"/>`;
@@ -320,7 +320,7 @@ function heroCard(d) {
 function statsCard(d) {
   const P = 24, G = 16;
   let y = 24;
-  let b = `<g>${storyBar(y, 2)}</g>`;
+  let b = `<g>${storyBar(y, 5)}</g>`;
   y += 24;
 
   // Row 1: contributions + streak
@@ -405,25 +405,7 @@ function statsCard(d) {
     c += text(pw - 36, ph / 2 + 14, n, { f: "black", size: fit(n, "black", 42, pw - 340), anchor: "end" });
     c += text(pw / 2, ph + 40, d.personality.blurb, { f: "semi", size: fit(d.personality.blurb, "semi", 22, pw - 40), anchor: "middle", opacity: 0.75 });
     b += anim(c, "rise", P, y);
-    y += ph + 72;
-  }
-
-  // Row 5: contribution grid for the year
-  {
-    const first = new Date(`${d.year}-01-01T00:00:00Z`);
-    const offset = first.getUTCDay();
-    const cols = 53, gw = W - P * 2, cell = (gw - (cols - 1) * 3) / cols;
-    const max = Math.max(...d.days.map((x) => x.contributionCount), 1);
-    let c = "";
-    for (const x of d.days) {
-      const idx = Math.round((Date.parse(`${x.date}T00:00:00Z`) - first) / 86400000) + offset;
-      const col = Math.floor(idx / 7), row = idx % 7;
-      const v = x.contributionCount;
-      const op = v === 0 ? 0.1 : 0.3 + 0.7 * Math.min(1, Math.sqrt(v / max));
-      c += `<rect x="${(col * (cell + 3)).toFixed(1)}" y="${(row * (cell + 3)).toFixed(1)}" width="${cell.toFixed(1)}" height="${cell.toFixed(1)}" rx="3" fill="${v === 0 ? C.paper : C.lime}" fill-opacity="${op.toFixed(2)}"/>`;
-    }
-    b += anim(c, "rise", P, y);
-    y += 7 * (cell + 3) + 24;
+    y += ph + 62;
   }
 
   const range = `${d.from.getUTCDate()} ${MON3[d.from.getUTCMonth()]} to ${d.to.getUTCDate()} ${MON3[d.to.getUTCMonth()]} ${d.year}`;
@@ -435,7 +417,7 @@ function statsCard(d) {
 
 function topCard(d) {
   const P = 24;
-  let b = `<rect width="${W}" height="100%" rx="32" fill="${C.blue}"/>` + `<g>${storyBar(28, 3)}</g>`;
+  let b = `<rect width="${W}" height="100%" rx="32" fill="${C.blue}"/>` + `<g>${storyBar(28, 6)}</g>`;
   const colW = (W - P * 2 - 48) / 2, lx = P + 24, rx = P + 24 + colW + 48;
   b += anim(label(lx, 84, "Top repos", { fill: C.lime }), "rise");
   b += anim(label(rx, 84, "By the numbers", { fill: C.lime }), "rise");
@@ -475,7 +457,7 @@ function careerCard() {
   const rowH = 68, top = 176;
   const H = top + items.length * rowH + 40;
   let b = `<rect width="${W}" height="${H}" rx="32" fill="${C.paper}"/>`;
-  b += `<g>${storyBar(28, 4).replaceAll(C.paper, C.ink)}</g>`;
+  b += `<g>${storyBar(28, 3).replaceAll(C.paper, C.ink)}</g>`;
   b += anim(label(P + 24, 84, "Experience & Studio", { fill: C.ink }), "rise");
   b += anim(text(P + 20, 140, "Studio & career journey", { f: "black", size: fit("Studio & career journey", "black", 52, W - 2 * P - 40), fill: C.ink }), "rise");
   items.forEach((it, i) => {
@@ -495,11 +477,140 @@ function careerCard() {
   return svg(W, H, b, `${config.displayName}'s studio and career journey`);
 }
 
+function aboutCard() {
+  const P = 24, G = 16, innerW = W - P * 2;
+  const ab = config.about || {};
+  let y = 24;
+  let b = `<g>${storyBar(y, 2)}</g>`;
+  y += 24;
+
+  // Row 1: Intro bento panel
+  const h1 = 216;
+  {
+    let c = `<rect width="${innerW}" height="${h1}" rx="28" fill="${C.ink2}"/>`;
+    c += label(28, 40, `About Me · ${config.location || "Indonesia"}`, { fill: C.lime, size: 13 });
+    c += `<rect x="${innerW - 224}" y="20" width="196" height="28" rx="14" fill="${C.lime}" fill-opacity="0.14"/>`;
+    c += label(innerW - 126, 39, "Open for Collaboration", { fill: C.lime, size: 11, anchor: "middle" });
+    const headline = `${config.fullName || config.displayName}`;
+    c += text(26, 94, headline, { f: "black", size: fit(headline, "black", 46, innerW - 56), fill: C.paper });
+    c += text(28, 128, ab.bio1 || "", { f: "semi", size: 18, fill: C.paper, opacity: 0.82 });
+    c += text(28, 154, ab.bio2 || "", { f: "semi", size: 18, fill: C.paper, opacity: 0.82 });
+    c += text(28, 190, `“${ab.quote || ""}”`, { f: "semi", size: 16, fill: C.lilac, opacity: 0.92 });
+    b += anim(c, "rise", P, y);
+  }
+  y += h1 + G;
+
+  // Row 2: 4 milestone stat tiles
+  const milestones = ab.milestones || [];
+  const h2 = 128, w4 = (innerW - G * 3) / 4;
+  const tileFills = [C.lime, C.pink, C.lilac, C.orange];
+  milestones.slice(0, 4).forEach((m, i) => {
+    let c = `<rect width="${w4}" height="${h2}" rx="24" fill="${tileFills[i % tileFills.length]}"/>`;
+    c += text(20, 74, m.value, { f: "black", size: fit(m.value, "black", 56, w4 - 40), fill: C.ink });
+    c += label(22, h2 - 22, m.label, { fill: C.ink, size: 12, opacity: 0.85 });
+    b += anim(c, "rise", P + i * (w4 + G), y);
+  });
+  y += h2 + G;
+
+  // Row 3: Currently Building (left) + Awards & Fun Fact (right)
+  const h3 = 200, colW = (innerW - G) / 2;
+  {
+    let c = `<rect width="${colW}" height="${h3}" rx="26" fill="${C.ink2}"/>`;
+    c += label(24, 38, "Currently Building", { fill: C.pink, size: 13 });
+    (ab.currently || []).forEach((line, idx) => {
+      const ly = 78 + idx * 38;
+      c += `<circle cx="30" cy="${ly - 5}" r="4.5" fill="${C.lime}"/>`;
+      c += text(46, ly, truncate(line, "semi", 16.5, colW - 70), { f: "semi", size: 16.5, fill: C.paper, opacity: 0.9 });
+    });
+    b += anim(c, "rise", P, y);
+  }
+  {
+    let c = `<rect width="${colW}" height="${h3}" rx="26" fill="${C.ink2}"/>`;
+    c += label(24, 38, "Awards & Fun Fact", { fill: C.lilac, size: 13 });
+    (ab.awards || []).forEach((line, idx) => {
+      const ly = 74 + idx * 30;
+      c += `<circle cx="30" cy="${ly - 5}" r="4" fill="${C.orange}"/>`;
+      c += text(44, ly, truncate(line, "semi", 15, colW - 68), { f: "semi", size: 15, fill: C.paper, opacity: 0.9 });
+    });
+    c += `<line x1="24" y1="126" x2="${colW - 24}" y2="126" stroke="${C.paper}" stroke-opacity="0.12" stroke-width="1.5"/>`;
+    c += text(24, 154, ab.funFact || "", { f: "semi", size: 15, fill: C.paper, opacity: 0.82 });
+    c += label(24, 180, ab.combo || "", { fill: C.lime, size: 12 });
+    b += anim(c, "rise", P + colW + G, y);
+  }
+  y += h3 + 28;
+  return svg(W, y, b, `About ${config.fullName || config.displayName}`);
+}
+
+async function stackCard() {
+  const P = 24, G = 16, innerW = W - P * 2, colW = (innerW - G) / 2;
+  const groups = config.stack || [];
+  const iconsDir = path.join(DIR, "..", "assets", "icons");
+  const iconCache = new Map();
+  for (const g of groups) {
+    for (const name of g.icons) {
+      if (!iconCache.has(name)) {
+        try {
+          const buf = await readFile(path.join(iconsDir, `${name}.svg`));
+          iconCache.set(name, `data:image/svg+xml;base64,${buf.toString("base64")}`);
+        } catch {
+          iconCache.set(name, null);
+        }
+      }
+    }
+  }
+
+  let y = 24;
+  let b = `<g>${storyBar(y, 4)}</g>`;
+  y += 44;
+  b += anim(label(P + 4, y, "Tools & Capabilities", { fill: C.lime, size: 13 }), "rise");
+  y += 44;
+  b += anim(text(P + 2, y, "Tech stack & AI ecosystem", { f: "black", size: 42, fill: C.paper }), "rise");
+  y += 28;
+
+  const tileH = 168, iconSize = 40, iconGap = 10;
+  for (let i = 0; i < groups.length; i += 2) {
+    const pair = groups.slice(i, i + 2);
+    pair.forEach((grp, colIdx) => {
+      const accentColor = C[grp.accent] || C.lime;
+      let c = `<rect width="${colW}" height="${tileH}" rx="24" fill="${C.ink2}"/>`;
+      c += `<circle cx="26" cy="30" r="5" fill="${accentColor}"/>`;
+      c += label(40, 35, grp.title, { fill: C.paper, size: 12.5 });
+
+      const valid = grp.icons.filter((n) => iconCache.get(n));
+      const splitAt = Math.ceil(valid.length / 2);
+      const rows = valid.length <= 7 ? [valid] : [valid.slice(0, splitAt), valid.slice(splitAt)];
+      const startY = rows.length === 1 ? 82 : 58;
+      rows.forEach((row, rIdx) => {
+        const rowW = row.length * iconSize + (row.length - 1) * iconGap;
+        const startX = (colW - rowW) / 2;
+        const ry = startY + rIdx * (iconSize + 12);
+        row.forEach((name, k) => {
+          const ix = startX + k * (iconSize + iconGap);
+          c += `<image x="${ix.toFixed(1)}" y="${ry.toFixed(1)}" width="${iconSize}" height="${iconSize}" href="${iconCache.get(name)}"/>`;
+        });
+      });
+
+      b += anim(c, "rise", P + colIdx * (colW + G), y);
+    });
+    y += tileH + G;
+  }
+
+  y += 12;
+  return svg(W, y, b, `${config.displayName}'s Tech Stack & AI Ecosystem`);
+}
+
 // ---------- main ----------
 const info = yearInfo();
 const user = DEMO ? demoData(info) : await fetchGitHub(config.login, info.from, info.to);
 const data = compute(user, info);
 await mkdir(OUT, { recursive: true });
-const cards = { "hero.svg": heroCard(data), "stats.svg": statsCard(data), "top.svg": topCard(data), "career.svg": careerCard() };
+const cards = {
+  "hero.svg": heroCard(data),
+  "about.svg": aboutCard(),
+  "career.svg": careerCard(),
+  "stack.svg": await stackCard(),
+  "stats.svg": statsCard(data),
+  "top.svg": topCard(data),
+};
 for (const [file, content] of Object.entries(cards)) await writeFile(path.join(OUT, file), content);
 console.log(`Wrapped ${data.year}: ${data.total} contributions, ${data.longestStreak}-day streak, personality "${data.personality.name}". Wrote ${Object.keys(cards).join(", ")} to ${path.relative(process.cwd(), OUT) || OUT}${DEMO ? " (demo data)" : ""}.`);

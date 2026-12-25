@@ -9,6 +9,7 @@ on:
     paths:
       - "wrapped/**"
       - "!wrapped/cards/**"
+      - "assets/icons/**"
       - ".github/workflows/wrapped.yml"
 
 permissions:

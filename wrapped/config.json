@@ -1,13 +1,70 @@
 {
   "login": "FahzzzStudio",
   "displayName": "Fahzzz",
+  "fullName": "Fahmi Dwi Santoso",
+  "role": "Creative Builder & Technologist",
+  "location": "Purbalingga, Indonesia",
   "tagline": "Creative Builder & Technologist · Fahzzz Creative Studio",
   "year": null,
+  "about": {
+    "bio1": "Bridging creative direction and digital engineering — shaping brand visuals,",
+    "bio2": "UI/UX, modern web products, Remotion motion, and AI-assisted workflows.",
+    "quote": "Design is not just what it looks like — it's how it feels.",
+    "milestones": [
+      { "value": "3+", "label": "Years Active" },
+      { "value": "500+", "label": "Projects Done" },
+      { "value": "250+", "label": "Clients" },
+      { "value": "90%", "label": "Satisfaction" }
+    ],
+    "currently": [
+      "Scaling Fahzzz Creative Studio & Agency OS",
+      "Creative Direction & Content @ UpCreative",
+      "Interactive web, Remotion video & AI agents"
+    ],
+    "awards": [
+      "1st Place · LKS Graphic Design Tech (2026)",
+      "3rd Place · Creative Poster PT SHA SOLO (2025)"
+    ],
+    "funFact": "I don't just design — I storytell visually.",
+    "combo": "Coffee + Creativity + Calm Beats"
+  },
   "career": [
     { "name": "Fahzzz Creative Studio", "role": "Founder & Creative Builder", "period": "2024 to now" },
     { "name": "UpCreative", "role": "Creative Direction & Content", "period": "2026 to now" },
     { "name": "jeksoed.id", "role": "UI/UX Designer (App Store)", "period": "2026" },
     { "name": "Noce & Menang", "role": "Social Media & Designer", "period": "2024 to 2026" },
     { "name": "PT. Prabha Cipta", "role": "Social Media Designer", "period": "2024 to 2025" }
+  ],
+  "stack": [
+    {
+      "title": "Frontend & Interactive Web",
+      "accent": "lime",
+      "icons": ["html", "css", "js", "ts", "react", "nextjs", "tailwind", "bootstrap", "vite", "framer", "gsap", "remotion", "shadcnui"]
+    },
+    {
+      "title": "Backend, Database & Data",
+      "accent": "pink",
+      "icons": ["nodejs", "python", "php", "java", "mysql", "postgres", "supabase", "sklearn", "pandas", "matplotlib", "streamlit"]
+    },
+    {
+      "title": "Design, Motion & Creative Suite",
+      "accent": "lilac",
+      "icons": ["figma", "ps", "ai", "ae", "pr", "au", "xd", "blender", "canva", "coreldraw", "lightroom", "indesign", "capcut", "davinciresolve"]
+    },
+    {
+      "title": "Workflow & Deployment",
+      "accent": "orange",
+      "icons": ["git", "github", "githubactions", "vercel", "netlify", "cloudflare", "vscode", "notion", "postman"]
+    },
+    {
+      "title": "AI Models & Coding Agents",
+      "accent": "lime",
+      "icons": ["gemini", "openai", "claude", "deepseek", "perplexity", "huggingface", "ollama", "openrouter", "antigravity", "cursor", "copilot", "anthropic"]
+    },
+    {
+      "title": "Generative Media & AI Automation",
+      "accent": "pink",
+      "icons": ["midjourney", "runway", "kling", "sora", "elevenlabs", "suno", "v0", "n8n", "mcp"]
+    }
   ]
 }
