@@ -21,9 +21,7 @@
   <br /><br />
   <img src="wrapped/cards/stack.svg" width="100%" alt="Tech stack & AI ecosystem: Frontend, Backend, Design Suite, Workflow, AI Models & Coding Agents, Generative Media AI" />
   <br /><br />
-  <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
-  <br /><br />
-  <img src="https://raw.githubusercontent.com/FahzzzStudio/FahzzzStudio/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub Contribution Snake" />
+  <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages, coding personality and animated contribution snake" />
   <br /><br />
   <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
 </div>

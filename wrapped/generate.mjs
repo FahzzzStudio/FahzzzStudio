@@ -317,7 +317,22 @@ function heroCard(d) {
   return svg(W, H, `<defs><clipPath id="hc"><rect width="${W}" height="${H}" rx="32"/></clipPath></defs>${body}`, `${config.displayName}'s ${d.year} GitHub Wrapped`);
 }
 
-function statsCard(d) {
+async function fetchSnakeInner() {
+  try {
+    const url = `https://raw.githubusercontent.com/${config.login}/${config.login}/output/github-contribution-grid-snake.svg`;
+    const res = await fetch(url, { headers: { "User-Agent": "github-wrapped-readme" } });
+    if (!res.ok) return null;
+    const raw = (await res.text()).trim();
+    const m = raw.match(/^<svg([^>]*)>([\s\S]*)<\/svg>$/);
+    if (!m) return null;
+    const vbMatch = m[1].match(/viewBox="([^"]+)"/);
+    return { viewBox: vbMatch ? vbMatch[1] : "-16 -32 880 192", inner: m[2] };
+  } catch {
+    return null;
+  }
+}
+
+async function statsCard(d) {
   const P = 24, G = 16;
   let y = 24;
   let b = `<g>${storyBar(y, 5)}</g>`;
@@ -411,7 +426,18 @@ function statsCard(d) {
   const range = `${d.from.getUTCDate()} ${MON3[d.from.getUTCMonth()]} to ${d.to.getUTCDate()} ${MON3[d.to.getUTCMonth()]} ${d.year}`;
   b += label(P + 4, y + 16, `github.com/${config.login}`, { fill: C.paper, size: 13, opacity: 0.6 });
   b += label(W - P - 4, y + 16, range, { fill: C.paper, size: 13, opacity: 0.6, anchor: "end" });
-  const H = y + 48;
+  y += 32;
+
+  // Row 5: Embedded animated contribution snake inside stats card
+  const snake = await fetchSnakeInner();
+  if (snake) {
+    const snakeW = W - P * 2;
+    const snakeH = Math.round((snakeW * 192) / 880);
+    b += `<svg x="${P}" y="${y}" width="${snakeW}" height="${snakeH}" viewBox="${snake.viewBox}">${snake.inner}</svg>`;
+    y += snakeH + 12;
+  }
+
+  const H = y + 20;
   return svg(W, H, b, `${config.displayName}'s ${d.year} GitHub stats: ${fmt(d.total)} contributions, ${d.longestStreak} day streak`);
 }
 
@@ -637,7 +663,7 @@ const cards = {
   "about.svg": await aboutCard(),
   "career.svg": careerCard(),
   "stack.svg": await stackCard(),
-  "stats.svg": statsCard(data),
+  "stats.svg": await statsCard(data),
   "top.svg": topCard(data),
 };
 for (const [file, content] of Object.entries(cards)) await writeFile(path.join(OUT, file), content);
