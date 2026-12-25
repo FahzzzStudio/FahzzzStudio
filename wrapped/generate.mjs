@@ -520,7 +520,7 @@ function aboutCard() {
     (ab.currently || []).forEach((line, idx) => {
       const ly = 78 + idx * 38;
       c += `<circle cx="30" cy="${ly - 5}" r="4.5" fill="${C.lime}"/>`;
-      c += text(46, ly, truncate(line, "semi", 16.5, colW - 70), { f: "semi", size: 16.5, fill: C.paper, opacity: 0.9 });
+      c += text(44, ly, truncate(line, "semi", 15, colW - 64), { f: "semi", size: 15, fill: C.paper, opacity: 0.9 });
     });
     b += anim(c, "rise", P, y);
   }

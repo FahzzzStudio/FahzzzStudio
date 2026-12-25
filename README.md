@@ -2,28 +2,7 @@
 
 <div align="center">
   <img src="wrapped/cards/hero.svg" width="100%" alt="Fahzzz's GitHub Wrapped" />
-</div>
-
-<!-- Social Media Icons (ganti placeholder YOUR_* sesuai akun Anda) -->
-<p align="center">
-  <a href="mailto:fahzzzstd04@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="36" height="36" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/fahmi-dwi-santoso-540127321/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="36" height="36" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/_fahzzz" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="36" height="36" alt="Instagram" /></a>
-  <a href="https://www.behance.net/fahzzzstudio" title="Behance"><img src="./assets/icons/behance.svg" width="36" height="36" alt="Behance" /></a>
-  <a href="https://www.pinterest.com/FahzzzStudioo" title="Pinterest"><img src="./assets/icons/pinterest.svg" width="36" height="36" alt="Pinterest" /></a>
-  <a href="https://github.com/FahzzzStudio" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="36" height="36" alt="GitHub" /></a>
-  <a href="https://twitter.com/fahzzz" title="X / Twitter"><img src="https://skillicons.dev/icons?i=twitter&theme=dark" width="36" height="36" alt="X / Twitter" /></a>
-  <a href="https://discord.com/users/YOUR_DISCORD_ID" title="Discord"><img src="https://skillicons.dev/icons?i=discord&theme=dark" width="36" height="36" alt="Discord" /></a>
-  <a href="https://your-portfolio-website.com" title="Portfolio Website"><img src="./assets/icons/portfolio.svg" width="36" height="36" alt="Portfolio Website" /></a>
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE" title="YouTube"><img src="./assets/icons/youtube.svg" width="36" height="36" alt="YouTube" /></a>
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK" title="TikTok"><img src="./assets/icons/tiktok.svg" width="36" height="36" alt="TikTok" /></a>
-  <a href="https://dribbble.com/YOUR_DRIBBBLE" title="Dribbble"><img src="./assets/icons/dribbble.svg" width="36" height="36" alt="Dribbble" /></a>
-  <a href="https://www.threads.net/@_fahzzz" title="Threads"><img src="./assets/icons/threads.svg" width="36" height="36" alt="Threads" /></a>
-  <a href="https://wa.me/62XXXXXXXXXX" title="WhatsApp"><img src="./assets/icons/whatsapp.svg" width="36" height="36" alt="WhatsApp" /></a>
-  <a href="https://t.me/YOUR_TELEGRAM" title="Telegram"><img src="./assets/icons/telegram.svg" width="36" height="36" alt="Telegram" /></a>
-</p>
-
-<div align="center">
+  <br /><br />
   <img src="wrapped/cards/about.svg" width="100%" alt="About Fahmi Dwi Santoso (Fahzzz): Creative Builder & Technologist, milestones, current focus, awards and fun fact" />
   <br /><br />
   <img src="wrapped/cards/career.svg" width="100%" alt="Studio & career journey: Fahzzz Creative Studio, UpCreative, jeksoed.id, Noce & Menang, PT. Prabha Cipta" />
@@ -82,6 +61,34 @@ console.log(`Hello! I'm ${fahzzz.name} (${fahzzz.alias}) — ${fahzzz.role}`);
 ```
 
 </details>
+
+<br />
+
+<!-- Connect With Me (ganti placeholder YOUR_* sesuai akun Anda) -->
+<div align="center">
+<table width="100%">
+  <tr>
+    <td align="center">
+      <b>CONNECT WITH ME</b><br /><br />
+      <a href="mailto:fahzzzstd04@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="38" height="38" alt="Gmail" /></a>
+      <a href="https://www.linkedin.com/in/fahmi-dwi-santoso-540127321/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" height="38" alt="LinkedIn" /></a>
+      <a href="https://www.instagram.com/_fahzzz" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="38" height="38" alt="Instagram" /></a>
+      <a href="https://www.behance.net/fahzzzstudio" title="Behance"><img src="./assets/icons/behance.svg" width="38" height="38" alt="Behance" /></a>
+      <a href="https://www.pinterest.com/FahzzzStudioo" title="Pinterest"><img src="./assets/icons/pinterest.svg" width="38" height="38" alt="Pinterest" /></a>
+      <a href="https://github.com/FahzzzStudio" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="38" height="38" alt="GitHub" /></a>
+      <a href="https://twitter.com/fahzzz" title="X / Twitter"><img src="https://skillicons.dev/icons?i=twitter&theme=dark" width="38" height="38" alt="X / Twitter" /></a>
+      <a href="https://discord.com/users/YOUR_DISCORD_ID" title="Discord"><img src="https://skillicons.dev/icons?i=discord&theme=dark" width="38" height="38" alt="Discord" /></a>
+      <a href="https://your-portfolio-website.com" title="Portfolio Website"><img src="./assets/icons/portfolio.svg" width="38" height="38" alt="Portfolio Website" /></a>
+      <a href="https://www.youtube.com/@YOUR_YOUTUBE" title="YouTube"><img src="./assets/icons/youtube.svg" width="38" height="38" alt="YouTube" /></a>
+      <a href="https://www.tiktok.com/@YOUR_TIKTOK" title="TikTok"><img src="./assets/icons/tiktok.svg" width="38" height="38" alt="TikTok" /></a>
+      <a href="https://dribbble.com/YOUR_DRIBBBLE" title="Dribbble"><img src="./assets/icons/dribbble.svg" width="38" height="38" alt="Dribbble" /></a>
+      <a href="https://www.threads.net/@_fahzzz" title="Threads"><img src="./assets/icons/threads.svg" width="38" height="38" alt="Threads" /></a>
+      <a href="https://wa.me/62XXXXXXXXXX" title="WhatsApp"><img src="./assets/icons/whatsapp.svg" width="38" height="38" alt="WhatsApp" /></a>
+      <a href="https://t.me/YOUR_TELEGRAM" title="Telegram"><img src="./assets/icons/telegram.svg" width="38" height="38" alt="Telegram" /></a>
+    </td>
+  </tr>
+</table>
+</div>
 
 <br />
 
