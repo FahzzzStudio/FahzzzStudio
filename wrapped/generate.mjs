@@ -477,9 +477,10 @@ function careerCard() {
   return svg(W, H, b, `${config.displayName}'s studio and career journey`);
 }
 
-function aboutCard() {
+async function aboutCard() {
   const P = 24, G = 16, innerW = W - P * 2;
   const ab = config.about || {};
+  const iconsDir = path.join(DIR, "..", "assets", "icons");
   let y = 24;
   let b = `<g>${storyBar(y, 2)}</g>`;
   y += 24;
@@ -537,7 +538,34 @@ function aboutCard() {
     c += label(24, 180, ab.combo || "", { fill: C.lime, size: 12 });
     b += anim(c, "rise", P + colW + G, y);
   }
-  y += h3 + 28;
+  y += h3 + G;
+
+  // Row 4: Connect With Me (social icons inside About card)
+  const socials = ab.socials || [];
+  if (socials.length) {
+    const h4 = 108, iconSize = 40, iconGap = 10;
+    const loaded = [];
+    for (const name of socials) {
+      try {
+        const buf = await readFile(path.join(iconsDir, `${name}.svg`));
+        loaded.push(`data:image/svg+xml;base64,${buf.toString("base64")}`);
+      } catch {
+        // skip missing icon
+      }
+    }
+    let c = `<rect width="${innerW}" height="${h4}" rx="24" fill="${C.ink2}"/>`;
+    c += label(innerW / 2, 32, "Connect With Me", { fill: C.lime, size: 12.5, anchor: "middle" });
+    const rowW = loaded.length * iconSize + Math.max(0, loaded.length - 1) * iconGap;
+    const startX = (innerW - rowW) / 2;
+    loaded.forEach((href, idx) => {
+      const ix = startX + idx * (iconSize + iconGap);
+      c += `<image x="${ix.toFixed(1)}" y="48" width="${iconSize}" height="${iconSize}" href="${href}"/>`;
+    });
+    b += anim(c, "rise", P, y);
+    y += h4 + 28;
+  } else {
+    y += 12;
+  }
   return svg(W, y, b, `About ${config.fullName || config.displayName}`);
 }
 
@@ -606,7 +634,7 @@ const data = compute(user, info);
 await mkdir(OUT, { recursive: true });
 const cards = {
   "hero.svg": heroCard(data),
-  "about.svg": aboutCard(),
+  "about.svg": await aboutCard(),
   "career.svg": careerCard(),
   "stack.svg": await stackCard(),
   "stats.svg": statsCard(data),
