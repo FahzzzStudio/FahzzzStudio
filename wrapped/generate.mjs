@@ -115,9 +115,12 @@ function yearInfo() {
   return { year, from, to };
 }
 
-const QUERY = `query($login:String!,$from:DateTime!,$to:DateTime!){
+const QUERY = `query($login:String!,$from:DateTime!,$to:DateTime!,$recentFrom:DateTime!,$now:DateTime!){
   user(login:$login){
     followers{totalCount}
+    recent:contributionsCollection(from:$recentFrom,to:$now){
+      contributionCalendar{weeks{contributionDays{date contributionCount}}}
+    }
     contributionsCollection(from:$from,to:$to){
       totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
       totalIssueContributions restrictedContributionsCount
@@ -139,10 +142,21 @@ const QUERY = `query($login:String!,$from:DateTime!,$to:DateTime!){
 async function fetchGitHub(login, from, to) {
   const token = process.env.GITHUB_TOKEN;
   if (!token) throw new Error("Set GITHUB_TOKEN (or run with --demo).");
+  const now = new Date();
+  const recentFrom = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 29));
   const res = await fetch("https://api.github.com/graphql", {
     method: "POST",
     headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": "github-wrapped-readme" },
-    body: JSON.stringify({ query: QUERY, variables: { login, from: from.toISOString(), to: to.toISOString() } }),
+    body: JSON.stringify({
+      query: QUERY,
+      variables: {
+        login,
+        from: from.toISOString(),
+        to: to.toISOString(),
+        recentFrom: recentFrom.toISOString(),
+        now: now.toISOString(),
+      },
+    }),
   });
   const json = await res.json();
   if (!res.ok || json.errors) throw new Error(`GitHub API error: ${JSON.stringify(json.errors || json)}`);
@@ -216,6 +230,11 @@ function compute(user, { year, from, to }) {
       stars: r.repository.stargazerCount,
     }));
 
+  const recentDays = (user.recent?.contributionCalendar?.weeks || [])
+    .flatMap((w) => w.contributionDays)
+    .filter((x) => x.date <= new Date().toISOString().slice(0, 10))
+    .slice(-30);
+
   const bestMonthIdx = monthly.indexOf(Math.max(...monthly));
   const bestDayIdx = weekday.indexOf(Math.max(...weekday));
   const d = {
@@ -226,7 +245,7 @@ function compute(user, { year, from, to }) {
     reviews: cc.totalPullRequestReviewContributions,
     issues: cc.totalIssueContributions,
     privateCount: cc.restrictedContributionsCount,
-    days, monthly, weekday, activeDays, longestStreak: longest, currentStreak: current, biggestDay,
+    days, recentDays: recentDays.length ? recentDays : days.slice(-30), monthly, weekday, activeDays, longestStreak: longest, currentStreak: current, biggestDay,
     bestMonth: { idx: bestMonthIdx, count: monthly[bestMonthIdx] },
     bestDay: { idx: bestDayIdx, count: weekday[bestDayIdx] },
     stars: user.repositories.nodes.reduce((a, n) => a + n.stargazerCount, 0),
@@ -437,18 +456,20 @@ async function statsCard(d) {
     y += snakeH + 16;
   }
 
-  // Row 6: 30-Day Activity Graph (natively rendered from GitHub GraphQL data)
+  // Row 6: 30-Day Activity Graph (all 30 dates + rolling cross-year support)
   {
-    const last30 = d.days.slice(-30);
+    const last30 = (d.recentDays || d.days).slice(-30);
     if (last30.length > 1) {
-      const gw = W - P * 2, gh = 216;
-      const padL = 44, padR = 22, padT = 56, padB = 34;
+      const gw = W - P * 2, gh = 228;
+      const padL = 44, padR = 22, padT = 56, padB = 46;
       const plotW = gw - padL - padR, plotH = gh - padT - padB;
       const max30 = Math.max(...last30.map((x) => x.contributionCount), 1);
       const sum30 = last30.reduce((a, x) => a + x.contributionCount, 0);
+      const fmtDate = (iso) => `${Number(iso.slice(8))} ${MON3[Number(iso.slice(5, 7)) - 1]}`.toUpperCase();
+      const range30 = `${fmtDate(last30[0].date)} – ${fmtDate(last30[last30.length - 1].date)}`;
 
       let c = `<rect width="${gw}" height="${gh}" rx="24" fill="${C.ink2}"/>`;
-      c += label(24, 34, "Activity Graph · Last 30 Days", { fill: C.lime, size: 12.5 });
+      c += label(24, 34, `Activity Graph · ${range30}`, { fill: C.lime, size: 12.5 });
       c += label(gw - 24, 34, `30D Total: ${fmt(sum30)} · Peak: ${fmt(max30)}`, { fill: C.paper, size: 11.5, anchor: "end", opacity: 0.72 });
 
       // Horizontal grid lines + Y labels
@@ -479,13 +500,26 @@ async function statsCard(d) {
       c += `<path d="${areaD}" fill="url(#agFill)"/>`;
       c += `<path d="${lineD}" fill="none" stroke="${C.lime}" stroke-width="3" stroke-linecap="round"/>`;
 
-      // Data points + X-axis date ticks
+      // Data points + ALL 30 daily date numbers + month boundary markers
+      let prevMonth = "";
       pts.forEach((p, i) => {
+        const dayNum = Number(p.d.date.slice(8));
+        const monIdx = Number(p.d.date.slice(5, 7)) - 1;
+        const mon = MON3[monIdx].toUpperCase();
         const isPeak = p.d.contributionCount === max30 && max30 > 0;
+        const isNewMonth = mon !== prevMonth;
+        prevMonth = mon;
+
         c += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isPeak ? 4.5 : 3}" fill="${isPeak ? C.pink : C.paper}" stroke="${C.ink2}" stroke-width="1.5"/>`;
-        if (i === 0 || i === pts.length - 1 || i % 5 === 0) {
-          const dt = `${Number(p.d.date.slice(8))} ${MON3[Number(p.d.date.slice(5, 7)) - 1]}`;
-          c += text(p.x.toFixed(1), gh - 12, dt.toUpperCase(), { f: "mono", size: 10, fill: C.paper, anchor: "middle", opacity: 0.55 });
+        c += text(p.x.toFixed(1), gh - 24, String(dayNum), {
+          f: "mono",
+          size: 9.5,
+          fill: isPeak ? C.pink : isNewMonth ? C.lime : C.paper,
+          anchor: "middle",
+          opacity: isPeak || isNewMonth ? 1 : 0.65,
+        });
+        if (isNewMonth && i < pts.length - 1) {
+          c += text(p.x.toFixed(1), gh - 10, mon, { f: "mono", size: 8.5, fill: C.lime, anchor: i === 0 ? "start" : "middle", opacity: 0.9 });
         }
       });
 
