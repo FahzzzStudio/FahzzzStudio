@@ -456,33 +456,40 @@ async function statsCard(d) {
     y += snakeH + 16;
   }
 
-  // Row 6: 30-Day Activity Graph (all 30 dates + rolling cross-year support)
+  // Row 6: 30-Day Activity Graph (all 30 dates + clean Y-axis multiples)
   {
     const last30 = (d.recentDays || d.days).slice(-30);
     if (last30.length > 1) {
-      const gw = W - P * 2, gh = 228;
-      const padL = 44, padR = 22, padT = 56, padB = 46;
+      const gw = W - P * 2, gh = 336;
+      const padL = 48, padR = 22, padT = 56, padB = 48;
       const plotW = gw - padL - padR, plotH = gh - padT - padB;
       const max30 = Math.max(...last30.map((x) => x.contributionCount), 1);
       const sum30 = last30.reduce((a, x) => a + x.contributionCount, 0);
       const fmtDate = (iso) => `${Number(iso.slice(8))} ${MON3[Number(iso.slice(5, 7)) - 1]}`.toUpperCase();
       const range30 = `${fmtDate(last30[0].date)} – ${fmtDate(last30[last30.length - 1].date)}`;
 
+      // Pick clean nice-number Y-axis steps (e.g. 5, 10, 20, 25, 50, 100...) for ~8-10 grid lines
+      const niceSteps = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
+      const rawStep = max30 / 9;
+      const step = niceSteps.find((s) => s >= rawStep) || Math.ceil(rawStep / 500) * 500;
+      const yMax = Math.max(step, Math.ceil(max30 / step) * step);
+      const tickCount = Math.round(yMax / step);
+
       let c = `<rect width="${gw}" height="${gh}" rx="24" fill="${C.ink2}"/>`;
       c += label(24, 34, `Activity Graph · ${range30}`, { fill: C.lime, size: 12.5 });
       c += label(gw - 24, 34, `30D Total: ${fmt(sum30)} · Peak: ${fmt(max30)}`, { fill: C.paper, size: 11.5, anchor: "end", opacity: 0.72 });
 
-      // Horizontal grid lines + Y labels
-      [0, 0.5, 1].forEach((t) => {
-        const gy = padT + plotH * (1 - t);
-        const val = Math.round(max30 * t);
-        c += `<line x1="${padL}" y1="${gy.toFixed(1)}" x2="${gw - padR}" y2="${gy.toFixed(1)}" stroke="${C.paper}" stroke-opacity="0.1" stroke-width="1"/>`;
-        c += text(padL - 10, gy + 4, String(val), { f: "mono", size: 10.5, fill: C.paper, anchor: "end", opacity: 0.5 });
-      });
+      // Horizontal grid lines + detailed Y-axis multiples
+      for (let t = 0; t <= tickCount; t++) {
+        const val = t * step;
+        const gy = padT + plotH * (1 - val / yMax);
+        c += `<line x1="${padL}" y1="${gy.toFixed(1)}" x2="${gw - padR}" y2="${gy.toFixed(1)}" stroke="${C.paper}" stroke-opacity="${t === 0 ? 0.18 : 0.08}" stroke-width="1"/>`;
+        c += text(padL - 10, gy + 4, fmt(val), { f: "mono", size: 10.5, fill: C.paper, anchor: "end", opacity: 0.62 });
+      }
 
       const pts = last30.map((x, i) => ({
         x: padL + (i / (last30.length - 1)) * plotW,
-        y: padT + plotH * (1 - x.contributionCount / max30),
+        y: padT + plotH * (1 - x.contributionCount / yMax),
         d: x,
       }));
 
@@ -500,8 +507,8 @@ async function statsCard(d) {
       c += `<path d="${areaD}" fill="url(#agFill)"/>`;
       c += `<path d="${lineD}" fill="none" stroke="${C.lime}" stroke-width="3" stroke-linecap="round"/>`;
 
-      // Data points + ALL 30 daily date numbers + month boundary markers
-      let prevMonth = "";
+      // Data points + ALL 30 daily date numbers + non-overlapping month markers
+      let prevMonth = "", lastMonthX = -999;
       pts.forEach((p, i) => {
         const dayNum = Number(p.d.date.slice(8));
         const monIdx = Number(p.d.date.slice(5, 7)) - 1;
@@ -511,15 +518,18 @@ async function statsCard(d) {
         prevMonth = mon;
 
         c += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isPeak ? 4.5 : 3}" fill="${isPeak ? C.pink : C.paper}" stroke="${C.ink2}" stroke-width="1.5"/>`;
-        c += text(p.x.toFixed(1), gh - 24, String(dayNum), {
+        c += text(p.x.toFixed(1), gh - 25, String(dayNum), {
           f: "mono",
           size: 9.5,
           fill: isPeak ? C.pink : isNewMonth ? C.lime : C.paper,
           anchor: "middle",
           opacity: isPeak || isNewMonth ? 1 : 0.65,
         });
-        if (isNewMonth && i < pts.length - 1) {
+        // Avoid month label collision when a month ends within 1-2 days of the chart start
+        const nextMonthSoon = i === 0 && pts.slice(1, 3).some((q) => q.d.date.slice(5, 7) !== p.d.date.slice(5, 7));
+        if (isNewMonth && i < pts.length - 1 && !nextMonthSoon && p.x - lastMonthX >= 36) {
           c += text(p.x.toFixed(1), gh - 10, mon, { f: "mono", size: 8.5, fill: C.lime, anchor: i === 0 ? "start" : "middle", opacity: 0.9 });
+          lastMonthX = p.x;
         }
       });
 
