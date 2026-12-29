@@ -23,6 +23,8 @@
   <br /><br />
   <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages, coding personality and animated contribution snake" />
   <br /><br />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=FahzzzStudio&theme=react-dark&hide_border=true&bg_color=0d1117&color=0ba9b4&line=0ba9b4&point=c7d3d4&area=true" width="100%" alt="FahzzzStudio Contribution Activity Graph (Last 30 Days)" />
+  <br /><br />
   <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
 </div>
 
