@@ -434,10 +434,67 @@ async function statsCard(d) {
     const snakeW = W - P * 2;
     const snakeH = Math.round((snakeW * 192) / 880);
     b += `<svg x="${P}" y="${y}" width="${snakeW}" height="${snakeH}" viewBox="${snake.viewBox}">${snake.inner}</svg>`;
-    y += snakeH + 12;
+    y += snakeH + 16;
   }
 
-  const H = y + 20;
+  // Row 6: 30-Day Activity Graph (natively rendered from GitHub GraphQL data)
+  {
+    const last30 = d.days.slice(-30);
+    if (last30.length > 1) {
+      const gw = W - P * 2, gh = 216;
+      const padL = 44, padR = 22, padT = 56, padB = 34;
+      const plotW = gw - padL - padR, plotH = gh - padT - padB;
+      const max30 = Math.max(...last30.map((x) => x.contributionCount), 1);
+      const sum30 = last30.reduce((a, x) => a + x.contributionCount, 0);
+
+      let c = `<rect width="${gw}" height="${gh}" rx="24" fill="${C.ink2}"/>`;
+      c += label(24, 34, "Activity Graph · Last 30 Days", { fill: C.lime, size: 12.5 });
+      c += label(gw - 24, 34, `30D Total: ${fmt(sum30)} · Peak: ${fmt(max30)}`, { fill: C.paper, size: 11.5, anchor: "end", opacity: 0.72 });
+
+      // Horizontal grid lines + Y labels
+      [0, 0.5, 1].forEach((t) => {
+        const gy = padT + plotH * (1 - t);
+        const val = Math.round(max30 * t);
+        c += `<line x1="${padL}" y1="${gy.toFixed(1)}" x2="${gw - padR}" y2="${gy.toFixed(1)}" stroke="${C.paper}" stroke-opacity="0.1" stroke-width="1"/>`;
+        c += text(padL - 10, gy + 4, String(val), { f: "mono", size: 10.5, fill: C.paper, anchor: "end", opacity: 0.5 });
+      });
+
+      const pts = last30.map((x, i) => ({
+        x: padL + (i / (last30.length - 1)) * plotW,
+        y: padT + plotH * (1 - x.contributionCount / max30),
+        d: x,
+      }));
+
+      // Smooth cubic Bezier path
+      let lineD = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[i], p1 = pts[i + 1];
+        const cx = ((p0.x + p1.x) / 2).toFixed(1);
+        lineD += ` C ${cx} ${p0.y.toFixed(1)}, ${cx} ${p1.y.toFixed(1)}, ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
+      }
+      const baseY = (padT + plotH).toFixed(1);
+      const areaD = `${lineD} L ${pts[pts.length - 1].x.toFixed(1)} ${baseY} L ${pts[0].x.toFixed(1)} ${baseY} Z`;
+
+      c += `<defs><linearGradient id="agFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${C.lime}" stop-opacity="0.38"/><stop offset="100%" stop-color="${C.lime}" stop-opacity="0.02"/></linearGradient></defs>`;
+      c += `<path d="${areaD}" fill="url(#agFill)"/>`;
+      c += `<path d="${lineD}" fill="none" stroke="${C.lime}" stroke-width="3" stroke-linecap="round"/>`;
+
+      // Data points + X-axis date ticks
+      pts.forEach((p, i) => {
+        const isPeak = p.d.contributionCount === max30 && max30 > 0;
+        c += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isPeak ? 4.5 : 3}" fill="${isPeak ? C.pink : C.paper}" stroke="${C.ink2}" stroke-width="1.5"/>`;
+        if (i === 0 || i === pts.length - 1 || i % 5 === 0) {
+          const dt = `${Number(p.d.date.slice(8))} ${MON3[Number(p.d.date.slice(5, 7)) - 1]}`;
+          c += text(p.x.toFixed(1), gh - 12, dt.toUpperCase(), { f: "mono", size: 10, fill: C.paper, anchor: "middle", opacity: 0.55 });
+        }
+      });
+
+      b += anim(c, "rise", P, y);
+      y += gh + 12;
+    }
+  }
+
+  const H = y + 16;
   return svg(W, H, b, `${config.displayName}'s ${d.year} GitHub stats: ${fmt(d.total)} contributions, ${d.longestStreak} day streak`);
 }
 
